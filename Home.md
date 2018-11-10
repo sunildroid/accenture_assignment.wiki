@@ -16,7 +16,8 @@ Code Building Guidelines :
 ### Espresso 
 ### JUnit
 
- Enhancement : Following things can be added
+### Enhancement : Following things can be added
+### Loading icon can be added for better user experience
 ### Dagger can be used for dependency injection
 ### Butterknife
 ### Exporting gradle library dependency in library configuration gradle 
